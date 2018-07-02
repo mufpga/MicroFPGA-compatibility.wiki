@@ -22,7 +22,7 @@ However, direct triggering is not flexible and does not allow for pulsing the la
 | FALLING| **duration** | The laser is pulsed for _duraction_ us, on each **falling** edge |
 | CAMERA|  | The laser is follows the camera trigger |
 
-Currently, the mojo has been written for six lasers (see [[Pins-mapping]]). You need to only provide a single camera input. In addition to **mode** and **duration**, a third parameter can be set: the **sequence**. The **sequence** corresponds to a 16 bits number which encode a sequence of trigger. The Mojo reads the binary number from the most-significant bit to the least significant one. If the bit is 1, then the laser will be triggered during the next camera exposure. If it is 0, it will not be triggered. The Micromanager adapter takes a number between 0 and 65535 corresponding to the decimal version of the binary sequence. Finally, the lasers are synchronized. This allows alternating sequences for instance (see examples).  
+Currently, the mojo has been written for six lasers (see [[Pins-mapping]]). You need to only provide a single camera input. In addition to **mode** and **duration**, a third parameter can be set: the **sequence**. The **sequence** corresponds to a 16 bits number which encode a sequence of trigger. The Mojo reads the binary number from the most-significant bit to the least significant one. If the bit is 1, then the laser will be triggered during the next camera exposure. If it is 0, it will not be triggered. The sequence is applied in RISING, FALLING and CAMERA modes. The Micromanager adapter takes a number between 0 and 65535 corresponding to the decimal version of the binary sequence. Finally, the lasers are synchronized, allowing alternating sequences for instance (see examples).  
 
 **Examples**:
 
@@ -36,3 +36,11 @@ Currently, the mojo has been written for six lasers (see [[Pins-mapping]]). You 
 | **Laser1**: 43690 <br> **Laser2**: 21845| 1010101010101010 <br> 0101010101010101  | **Laser1** and **Laser2** are alternating| 
 
 Use a [binary-to-decimal converter](https://www.binaryhexconverter.com/binary-to-decimal-converter "One binary to decimal converter") to get the sequence right.
+
+**Summary for Micro-manager**, for each laser (number = #):
+
+| Property  |  Description |  Use|
+| :-------------: |:-------------:| :-----:|
+| Mode | Triggering mode of the laser <br>(OFF\ON\RISING\FALLING\CAMERA)| OFF = 0 <br> ON = 1 <br> RISING = 2 <br> FALLING = 3 <br> CAMERA = 4| 
+| Duration | Pulse length of the trigger in us <br>(RISING\FALLING modes)| 0-65535 us| 
+| Sequence | Decimal value corresponding to a 16 bits <br>binary sequence of ON and OFF <br>(RISING\FALLING\CAMERA modes) | 0-65535| 
