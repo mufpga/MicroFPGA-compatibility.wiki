@@ -12,6 +12,8 @@ Cameras (whether EMCCD or sCMOS) are usually delivered with an output cable to t
 
 However, direct triggering is not flexible and does not allow for pulsing the lasers to reduce effective laser power or alternating the triggering between two lasers. **MicroMojo** act as a modulator of the camera signal to produce a laser trigger that can be pulsed or synchronized between lasers. **A camera signal must be provided to the Mojo (refer to [[Pins-mapping]] for the input\output pins).**
 
+:exclamation: **Do not supply the camera signal with more than 3.3V to the Mojo**
+
 **MicroMojo** offers several trigger mode:
 
 | Trigger mode | Parameters | Description  |
@@ -69,3 +71,12 @@ A [servo position signal](https://en.wikipedia.org/wiki/Servo_control "Wikipedia
 
 ## PWM
 ## Analog read-out
+
+:exclamation: **Do not supply inputs with more than 3.3V to the Mojo**
+
+The Mojo has eight analog read-out pins. Using the **MicroMojo**, you can read-out the measured voltage scaled to 0-1024:
+
+| Mojo read-out |  Voltage|
+| :-------------: |:-------------:| 
+| 0 | 0V |
+| 1024 | 3.3V|
