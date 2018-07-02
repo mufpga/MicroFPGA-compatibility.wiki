@@ -45,7 +45,27 @@ Use a [binary-to-decimal converter](https://www.binaryhexconverter.com/binary-to
 | Duration# | Pulse length of the trigger in us <br>(RISING\FALLING modes)| 0-65535 us| 
 | Sequence# | Decimal value corresponding to a 16 bits <br>binary sequence of ON and OFF <br>(RISING\FALLING\CAMERA modes) | 0-65535| 
 
+For debugging, consult the [[FAQ]].
+
 ## TTL
+
+TTL signals are often used to set a device on or off. A typical use are electronic flip-mirrors, in which a TTL low will send the mirror to its _out_ position, and a TTL high to its _in_ position. **MicroMojo** has currently six TTL signals  (see [[Pins-mapping]]).
+
+| Property |  Value |
+| :-------------: |:-------------:| 
+| ON | 1 |
+| OFF | 0 |
+
 ## Servo
+
+Servos typically require three signals: power, ground and position. The Mojo has two different power outputs **+V** (3.3V) and **RAW** (5V). These can be used to drive the servos power, in addition to one of the **GND** pin. The position signal is delivered by the pin corresponding to the servo (see [[Pins-mapping]]).
+
+A [servo position signal](https://en.wikipedia.org/wiki/Servo_control "Wikipedia Servo control") is usually a PWM signal between 1ms and 2 ms. The **MicroMojo** follows this standard with a resolution on the pulse width of 16 bits:
+
+| Position |  Value |
+| :-------------: |:-------------:| 
+| Minimum | 0 |
+| Maximum | 65535 |
+
 ## PWM
 ## Analog read-out
