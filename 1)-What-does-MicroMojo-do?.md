@@ -15,11 +15,24 @@ However, direct triggering is not flexible and does not allow for pulsing the la
 **MicroMojo** offers several trigger mode:
 
 | Trigger mode | Parameters | Description  |
-| :------------- |:-------------:| :-----:|
+| :-------------: |:-------------:| :-----:|
 | OFF|  | The laser is always off|
 | ON      |  | The laser is always on |
 | RISING| **duration** | The laser is pulsed for _duraction_ us, on each **rising** edge |
 | FALLING| **duration** | The laser is pulsed for _duraction_ us, on each **falling** edge |
 | CAMERA|  | The laser is follows the camera trigger |
 
-Currently, the mojo has been written for six lasers (see [[Pins-mapping]]). You need to only provide a single camera input. In addition to **mode** and **duration**, a third parameter 
+Currently, the mojo has been written for six lasers (see [[Pins-mapping]]). You need to only provide a single camera input. In addition to **mode** and **duration**, a third parameter can be set: the **sequence**. The **sequence** corresponds to a 16 bits number which encode a sequence of trigger. The Mojo reads the binary number from the most-significant bit to the least significant one. If the bit is 1, then the laser will be triggered during the next camera exposure. If it is 0, it will not be triggered. The Micromanager adapter takes a number between 0 and 65535 corresponding to the decimal version of the binary sequence. Finally, the lasers are synchronized. This allows alternating sequences for instance (see examples).  
+
+**Examples**:
+
+
+| Decimal      |       Binary |    Description  |
+| :-------------: |:-------------:| :-----:|
+| 0| 0000000000000000 | The laser is always off| 
+| 65535 | 1111111111111111 | The laser is always on| 
+| 43690 | 1010101010101010 | The laser is on every two triggers (starting with on)| 
+| 51884 | 1100101010101100 | See pattern | 
+| **Laser1**: 43690 <br> **Laser2**: 21845| 1010101010101010 <br> 0101010101010101  | **Laser1** and **Laser2** are alternating| 
+
+Use a [binary-to-decimal converter](https://www.binaryhexconverter.com/binary-to-decimal-converter "One binary to decimal converter") to get the sequence right.
