@@ -1,1 +1,1 @@
-afds
+In order to upload the firmware to the Mojo, you will first need to install [[ISE|https://embeddedmicro.com/pages/installing-ise]] and the [[Mojo IDE|https://embeddedmicro.com/pages/mojo-ide]]. Once you have verified that you can launch the Mojo IDE, open _MicroMojo/Firmware/MicroMojo2.mojo_. The Lucid project should look like this:
