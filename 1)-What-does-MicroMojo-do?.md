@@ -41,6 +41,6 @@ Use a [binary-to-decimal converter](https://www.binaryhexconverter.com/binary-to
 
 | Property  |  Description |  Use|
 | :-------------: |:-------------:| :-----:|
-| Mode | Triggering mode of the laser <br>(OFF\ON\RISING\FALLING\CAMERA)| OFF = 0 <br> ON = 1 <br> RISING = 2 <br> FALLING = 3 <br> CAMERA = 4| 
-| Duration | Pulse length of the trigger in us <br>(RISING\FALLING modes)| 0-65535 us| 
-| Sequence | Decimal value corresponding to a 16 bits <br>binary sequence of ON and OFF <br>(RISING\FALLING\CAMERA modes) | 0-65535| 
+| Mode# | Triggering mode of the laser <br>(OFF\ON\RISING\FALLING\CAMERA)| OFF = 0 <br> ON = 1 <br> RISING = 2 <br> FALLING = 3 <br> CAMERA = 4| 
+| Duration# | Pulse length of the trigger in us <br>(RISING\FALLING modes)| 0-65535 us| 
+| Sequence# | Decimal value corresponding to a 16 bits <br>binary sequence of ON and OFF <br>(RISING\FALLING\CAMERA modes) | 0-65535| 
