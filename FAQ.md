@@ -1,4 +1,4 @@
-## Debugging
+# Debugging
 
 ### The laser trigger provides no signal
 
@@ -15,7 +15,7 @@ The Mojo cannot drive too many servos at the same time. Servos need three inputs
 * Consider driving the servo with an external source, while using the Mojo servo output as the servo signals. (do not forget to link the ground).
 
 
-## Electronics
+# Electronics
 
 ### I use the PWM output with a low-pass filter to produce an analog signal, but the device seems to not work to its full capacity. 
 
@@ -25,7 +25,7 @@ If the device expects a 0-5V analog signal, then the 3.3V of the Mojo might not 
 
 See previous point.
 
-## Changing the source code
+# Changing the source code
 
 ### How to change a signal corresponding pin?
 
