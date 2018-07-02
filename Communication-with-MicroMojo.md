@@ -15,12 +15,13 @@ A command to the Mojo consists a single bit to issue a **WRITE** (1) or **READ**
 | Servo position | 40 + servo number (0-6) | 0-65535 | 
 | PWM | 50 + PWM number (0-6) | 0-255 | 
 | Analog signal <br>(READ only)| 60 + Analog number (0-8) | Not applicable | 
+| Version <br>(READ only)| 100 | Not applicable | 
 
 **Examples**:
 
 * Change the laser sequence of laser3 to 1010101010101010 (=43690):
 
-Write = **1**
+READ/WRITE= **1**
 
 Address = 20 + 3 = **24x{0} 00010111** (where 24x{0} is 24 bits with all bits set to 0)
 
@@ -31,3 +32,16 @@ Resulting sequence:
 | READ/WRITE | Address |  Value  |
 | :-------------: |:-------------:| :-----:|
 | 1 | 00000000000000000000000000010111 | 00000000000000001010101010101010 |
+
+
+* Read the position of servo2:
+
+READ/WRITE = **0**
+
+Address = 40 + 2 = **24x{0} 00101010**
+
+| READ/WRITE | Address | 
+| :-------------: |:-------------:| 
+| 0 | 00000000000000000000000000101010 |  
+
+After a READ request, the Mojo will send 32bits, corresponding to the requested value. A READ request to an unknown address will be answered by the **unknown command error** = 65535.
