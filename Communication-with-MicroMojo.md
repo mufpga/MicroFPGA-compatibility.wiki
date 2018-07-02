@@ -4,7 +4,7 @@
 
 ## API
 
-A command to the Mojo consists a single bit to issue a **WRITE** (1) or **READ** (0) command, and then the address corresponding the desired parameters (32 bits) and finally a value in the case of a WRITE command (32 bits). Here are tables of the parameters:
+A command to the Mojo consists a single bit to issue a **WRITE** (1) or **READ** (0) command, and then the address corresponding the desired parameters (32 bits) and finally a value in the case of a WRITE request (32 bits). Here are tables of the parameters:
 
 | Parameter | Address |  Values  |
 | :-------------: |:-------------:| :-----:|
