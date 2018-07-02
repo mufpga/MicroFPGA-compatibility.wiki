@@ -1,6 +1,6 @@
 The **MicroMojo** allows you to generate different types of signal to control elements on a microscope or an experimental set-up:
 
-* Laser triggering
+* [Laser triggering](#laser-triggering)
 * TTL
 * Servo
 * PWM
