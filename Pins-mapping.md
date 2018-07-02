@@ -1,4 +1,4 @@
-The pins mapping can be found in the _MicroMojo/Firmware/constraint/user.ucf_ file. Should one change any of these pins, the firmware will need to be recompiled and reuploaded on the Mojo.
+The pins mapping can be found in the _MicroMojo/Firmware/constraint/user.ucf_ file. Should one change any of these pins, the firmware would need to be recompiled and re-uploaded to the Mojo.
 
 The analog input pins are fixed and are the A0, A1, A4, A5, A6 and A7. 
 
