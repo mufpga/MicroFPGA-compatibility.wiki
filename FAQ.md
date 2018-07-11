@@ -14,6 +14,11 @@ The Mojo cannot drive too many servos at the same time. Servos need three inputs
 * If you need to drive a large servo, use the **RAW** pin on the Mojo, which supplies 5V.
 * Consider driving the servo with an external source, while using the Mojo servo output as the servo signals. (do not forget to link the ground).
 
+### I cannot upload the firmware to the Mojo
+![image005](https://user-images.githubusercontent.com/6367888/42569539-179c1444-8511-11e8-8071-ccd582d1567e.jpg)
+
+Such error can arise due to the discontinuation of ISE support (Xilinx) for Windows version later than 7. Please refer to [Installing ISE](https://embeddedmicro.com/pages/installing-ise) for some workarounds.
+
 
 # Electronics
 
