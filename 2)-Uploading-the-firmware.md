@@ -1,6 +1,6 @@
 In order to upload the firmware to the Mojo, you will first need to install [[ISE|https://embeddedmicro.com/pages/installing-ise]] and the [[Mojo IDE|https://embeddedmicro.com/pages/mojo-ide]]. 
 
-:warning: Under later windows version (8 and 10), the ISE might encounter some issues with the PlanAhead and the Xilinx Licence Manager. See the [[ISE|https://embeddedmicro.com/pages/installing-ise]] for various fixes.
+:warning: Under later windows version (8 and 10), the ISE might encounter some issues with the PlanAhead and the Xilinx Licence Manager. See [[ISE|https://embeddedmicro.com/pages/installing-ise]] for various fixes.
 
 Once you have verified that you can launch the Mojo IDE and the Xilinx license manager, open the _MicroMojo/Firmware/MicroMojo2.mojo_ file. The Lucid project should look like this:
 
