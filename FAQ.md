@@ -15,9 +15,19 @@ The Mojo cannot drive too many servos at the same time. Servos need three inputs
 * Consider driving the servo with an external source, while using the Mojo servo output as the servo signals. (do not forget to link the ground).
 
 ### I cannot upload the firmware to the Mojo
+
+Example (the error might be different):
+
 ![image005](https://user-images.githubusercontent.com/6367888/42569539-179c1444-8511-11e8-8071-ccd582d1567e.jpg)
 
 Such error can arise due to the discontinuation of ISE support (Xilinx) for Windows version later than 7. Please refer to [Installing ISE](https://embeddedmicro.com/pages/installing-ise) for some workarounds.
+
+In the case of Windows 8 and 10 (64 bits), you might need to refer to [this page](https://www.eevblog.com/forum/microcontrollers/guide-getting-xilinx-ise-to-work-with-windows-8-64-bit/), and in particular:
+* Fixing Project Navigator, iMPACT and License Manager
+* Fixing PlanAhead not opening from 64-bit Project Navigator
+
+[Solution by BytesGuy on www.eevblog.com/forum](https://www.eevblog.com/forum/microcontrollers/guide-getting-xilinx-ise-to-work-with-windows-8-64-bit/)
+![win8-10](https://user-images.githubusercontent.com/6367888/42575195-350780c2-8520-11e8-9834-98c1ac038ca2.PNG)
 
 
 # Electronics
