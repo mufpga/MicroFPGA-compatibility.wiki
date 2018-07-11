@@ -20,8 +20,8 @@ However, direct triggering is not flexible and does not allow for pulsing the la
 | :-------------: |:-------------:| :-----:|
 | OFF|  | The laser is always off|
 | ON      |  | The laser is always on |
-| RISING| **duration** | The laser is pulsed for _duraction_ us, on each **rising** edge |
-| FALLING| **duration** | The laser is pulsed for _duraction_ us, on each **falling** edge |
+| RISING| **duration** | The laser is pulsed for _duraction_ micro-seconds, on each **rising** edge |
+| FALLING| **duration** | The laser is pulsed for _duraction_ micro-seconds, on each **falling** edge |
 | CAMERA|  | The laser is follows the camera trigger |
 
 Currently, the mojo has been written for six lasers (see [[Pins-mapping]]). You need to only provide a single camera input. In addition to **mode** and **duration**, a third parameter can be set: the **sequence**. The **sequence** corresponds to a 16 bits number which encode a sequence of trigger. The Mojo reads the binary number from the most-significant bit to the least significant one. If the bit is 1, then the laser will be triggered during the next camera exposure. If it is 0, it will not be triggered. The sequence is applied in RISING, FALLING and CAMERA modes. The Micromanager adapter takes a number between 0 and 65535 corresponding to the decimal version of the binary sequence. Finally, the lasers are synchronized, allowing alternating sequences for instance (see examples).  
