@@ -28,7 +28,8 @@ In the case of Windows 8 and 10 (64 bits), you might need to refer to [this page
 
 [Solution by BytesGuy on www.eevblog.com/forum](https://www.eevblog.com/forum/microcontrollers/guide-getting-xilinx-ise-to-work-with-windows-8-64-bit/)
 ![win8-10](https://user-images.githubusercontent.com/6367888/42575195-350780c2-8520-11e8-9834-98c1ac038ca2.PNG)
-(Note that it requires to replace a bat file with one attached to the message on the forum, please contact us if the link is not working anymore)
+
+Note that it requires to replace a bat file with the one attached to the message on the forum. The difference between the original file and the one attached to the post if the following: all occurrences of "win64" are replaced by "win32", forcing the PlanAhead to execute its 32 bits version (regardless of the required architecture).
 
 # Electronics
 
