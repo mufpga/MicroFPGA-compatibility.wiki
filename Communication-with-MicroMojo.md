@@ -1,3 +1,5 @@
+The communication with MicroMojo is largely based on [Lucid tutorial](https://embeddedmicro.com/blogs/tutorials/register-interface).
+
 ## COMport settings
 
 * Baudrate: 9600
@@ -44,4 +46,4 @@ Address = 40 + 2 = **24x{0} 00101010**
 | :-------------: |:-------------:| 
 | 0 | 00000000000000000000000000101010 |  
 
-After a READ request, the Mojo will send 32bits, corresponding to the requested value. A READ request to an unknown address will be answered by the **unknown command error** = 65535.
+After a READ request, the Mojo will send 32bits, corresponding to the requested value. A READ request to an unknown address will be answered by the **unknown command error** = 38730. Note that this will create an error if you try to set the value of the trigger sequence (1001011101001010), of the pulse duration or of the servo position (and if any analog value is exactly 38730).
