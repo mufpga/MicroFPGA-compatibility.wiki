@@ -4,8 +4,9 @@
 
 1. Make sure that you are measuring the right pin.
 2. Test if you get a signal when setting the **mode** to **ON**. (In Micromanager, **mode = 1**)
-3. If the ON/OFF modes are working but not the other modes, verify that the **camera** signal is a square trigger pattern.
-4. If the camera signal is fine, then also check that **duration** is not 0 (and large enough to be detected) for RISING/FALLING modes and that **sequence** is equal to **65535** (or 1111111111111111 in binary).
+3. If the ON/OFF modes are working but not the other modes, check that **duration** is not 0 (and large enough to be detected) for RISING/FALLING modes and that **sequence** is equal to **65535** (or 1111111111111111 in binary).
+3. Verify that the **camera** signal is a square trigger pattern.
+
 
 ### I use several servos with the Mojo, and their behaviour is not reproducible
 
