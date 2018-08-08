@@ -1,4 +1,4 @@
-The communication with MicroMojo is largely based on [Lucid tutorial](https://embeddedmicro.com/blogs/tutorials/register-interface).
+The communication with MicroMojo is largely based on the [Register Interface](https://embeddedmicro.com/blogs/tutorials/register-interface) from EmbeddedMicro.
 
 ## COMport settings
 
